@@ -1,0 +1,6 @@
+{
+  "name": "KÁVÉZÓ — Specialty Coffee & Coolers | Pabna",
+  "description": "Specialty hot espresso, iced coffee, freeze-blended frappes, mojitos, iced teas, and milkshakes at 2nd Floor, A.R Plaza, A. Hamid Road, Pabna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
